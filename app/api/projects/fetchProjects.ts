@@ -9,7 +9,8 @@ export const fetchProjects = (supabase) =>
                 github_url,
                 demo_url,
                 image_url,
-                created_at
+                created_at,
+                status
             `,
     )
     .order("id", { ascending: true });
